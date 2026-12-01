@@ -1,0 +1,12 @@
+{
+  "latitude": 13.0785,
+  "longitude": 80.2685,
+  "altitude_m": 85.0,
+  "gimbal_pitch_deg": -78.0,
+  "yaw_deg": 18.0,
+  "roll_deg": 0.0,
+  "focal_length_mm": 24.0,
+  "sensor_width_mm": 36.0,
+  "is_simulated": true,
+  "note": "Simulated UAV telemetry for hackathon demonstration around Chennai coastal corridor."
+}
