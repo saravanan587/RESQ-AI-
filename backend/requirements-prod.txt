@@ -1,0 +1,20 @@
+# Production dependencies for Google Cloud Run
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+python-multipart==0.0.19
+
+# Computer Vision & Image/Video Processing
+ultralytics==8.3.49
+opencv-python-headless==4.10.0.84
+pillow==11.0.0
+numpy==2.1.3
+
+# Agentic Orchestration
+langgraph==0.2.59
+
+# Geospatial Intelligence
+geopandas==1.0.1
+shapely==2.0.6
+pyproj==3.7.0
