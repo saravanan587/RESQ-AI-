@@ -3,9 +3,11 @@
 # --- Stage 1: Build React + TypeScript + Tailwind production frontend ---
 FROM node:20-slim AS frontend-build
 WORKDIR /app/frontend
-COPY frontend/package*.json ./
+COPY package*.json ./
 RUN npm ci --no-audit --no-fund
-COPY frontend/ ./
+COPY index.html tsconfig.json vite.config.ts tailwind.config.js postcss.config.js* ./
+COPY src/ ./src/
+RUN npm run build
 RUN npm run build
 
 # --- Stage 2: Python FastAPI + CV + Geospatial runtime ---
